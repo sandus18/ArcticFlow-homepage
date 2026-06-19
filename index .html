@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arctic Flow</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+
+    <!-- navbar -->
+    <nav class="navBar">
+        <!-- brandname -->
+        <div class="brand">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/001/194/635/small/snowflake.png"
+                alt="logo" class="brandLogo">
+            <h1 class="brandName">ArcticFlow</h1>
+        </div>
+
+        <!-- Checkbox -->
+        <input class="check" type="checkbox" id="check">
+
+
+
+        <label for="check" class="menuBtn">
+            <i  class="fa-solid fa-bars"></i>
+        </label>
+
+        <!-- navlist -->
+        <ul class="navList">
+            <li class="navLinks"><a href="#home" class="link">Home</a></li>
+            <li class="navLinks"><a href="#services" class="link">Services</a></li>
+            <li class="navLinks"><a href="#contact" class="link">About</a></li>
+            <li class="navLinks"><a href="#review" class="link">Reviews</a></li>
+            <li class="navLinks"><a href="#contact" class="link">Contact</a></li>
+        </ul>
+        <a href="#" class="quoteBtn">Get a Free Quote</a>
+    </nav>
+
+
+    <!-- hero section  -->
+    <section id="home" class="hero-section py-5">
+        <div class="container">
+            <div class="hero-card">
+                <div class="row align-items-center g-4">
+
+                    <!-- Left Content -->
+                    <div class="col-lg-7 col-md-12">
+                        <h1 class="heroTitle">
+                            Stay Cool, Stay Comfortable.
+                            <br>
+                            Expert AC Installation You Trust.
+                        </h1>
+
+                        <p class="hero-text">
+                            Reliable, energy efficiency, certified technicians,
+                            and fast service
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3 mb-4">
+                            <a href="#" class="btn btn-primary hero-btn">
+                                Book installation today
+                            </a>
+
+                            <a href="#" class="btn btn-outline-primary hero-btn">
+                                Speak with Specialist
+                            </a>
+                        </div>
+
+                        <div class="hero-features">
+                            <span><i class="fa-solid fa-star"></i> 3 Star Rated</span>
+                            <span><i class="fa-regular fa-shield-halved"></i> Licensed & Insured</span>
+                            <span> <i class="fa-solid fa-calendar"></i>
+                                Same-Day Appointments</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="col-lg-5 col-md-12 text-center">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600"
+                            alt="AC Technician" class="img-fluid hero-img">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- cards -->
+    <section id="services" class="services py-5">
+        <div class="container">
+            <h2 class="mb-5 fw-bold">Our Services</h2>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-snow fs-1 text-primary"></i>
+
+                            <h5 class="card-title mt-3">AC Installation</h5>
+
+                            <small class="text-muted d-block mb-3">
+                                New system setup & configuration
+                            </small>
+
+                            <p class="card-text">
+                                Professional installation of energy-efficient air
+                                conditioning systems for homes and offices. Our
+                                certified technicians ensure safe setup and optimal
+                                performance from day one.
+                            </p>
+
+                            <a href="#" class="btn btn-primary rounded-pill px-4">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-box-seam fs-1 text-primary"></i>
+
+                            <h5 class="card-title mt-3">AC Replacement</h5>
+
+                            <small class="text-muted d-block mb-3">
+                                Old unit removal & upgrade
+                            </small>
+
+                            <p class="card-text">
+                                Upgrade your old or inefficient AC with modern,
+                                high-performance units. We help you choose the right
+                                system and handle the complete replacement process.
+                            </p>
+
+                            <a href="#" class="btn btn-primary rounded-pill px-4">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6 mx-md-auto">
+                    <div class="card service-card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-tools fs-1 text-primary"></i>
+
+                            <h5 class="card-title mt-3">Maintenance & Repair</h5>
+
+                            <small class="text-muted d-block mb-3">
+                                Regular servicing & quick fixes
+                            </small>
+
+                            <p class="card-text">
+                                Keep your AC running smoothly with regular
+                                maintenance and quick repairs. We diagnose issues
+                                early to improve efficiency and extend system life.
+                            </p>
+
+                            <a href="#" class="btn btn-primary rounded-pill px-4">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonial -->
+    <section id="review" class="py-5" style="background:#dff0ff;">
+        <div class="container">
+
+            <div class="row g-5 align-items-start">
+
+                <!-- Testimonials -->
+                <div class="col-lg-7">
+                    <h2 class="fw-bold mb-4">Testimonials</h2>
+
+                    <div class="bg-white rounded-4 shadow-sm p-4">
+                        <div class="row text-center">
+
+                            <div class=" col-md-4">
+                                <img src="./images/dp1.png" class="rounded-circle mb-2" width="70" height="70">
+                                <h3 class="mt-1">John</h3>
+                                <div class="text-primary">★★★★★</div>
+                                <small class="text-muted">Best in town</small>
+
+                            </div>
+
+                            <div class="col-md-4">
+                                <img src="./images/dp2.png" class="rounded-circle mb-2" width="70" height="70">
+                                <h3 class="mt-1">Anita</h3>
+                                <div class="text-primary">★★★★★</div>
+                                <small class="text-muted">Best service</small>
+
+                            </div>
+
+                            <div class="col-md-4">
+                                <img src="./images/dp3.png" class="rounded-circle mb-2" width="70" height="70">
+                                <h3 class="mt-1">Zara</h3>
+                                <div class="text-primary">★★★★★</div>
+                                <small class="text-muted">On time service</small>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Why Choose Us -->
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4">Why Choose Us?</h2>
+
+                    <ul class="list-unstyled fs-5">
+                        <li class="mb-3"><i class="fa-solid fa-hammer"></i> Certified Technicians</li>
+                        <li class="mb-3"> <i class="fa-solid fa-tag"></i>Transparent Pricing</li>
+                        <li class="mb-3"><i class="fa-regular fa-clock"></i> Fast Response Time</li>
+                        <li class="mb-3"><i class="fa-solid fa-handshake-angle"></i> Reliable Support</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+   
+     
+
+
+    <!-- Footer -->
+    <footer id="contact" class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Company Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="footer-logo"> ArcticFlow</h3>
+                    <p>
+                        Professional AC installation, replacement,
+                        maintenance, and repair services for homes
+                        and businesses.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Reviews</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">AC Installation</a></li>
+                        <li><a href="#">AC Replacement</a></li>
+                        <li><a href="#">Maintenance</a></li>
+                        <li><a href="#">Repair</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contact Us</h5>
+                    <p> Kochi, Kerala</p>
+                    <p> +91 98765 43210</p>
+                    <p>support@arcticflow.com</p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+                <p class="mb-0">
+                    © 2026 ArcticFlow. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>
